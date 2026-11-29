@@ -1,8 +1,8 @@
 {
-  "takenAt": "2026-11-28T09:18:47.694Z",
+  "takenAt": "2026-11-29T09:15:19.486Z",
   "instagram": {
     "account": {
-      "error": "Error validating access token: Session has expired on Tuesday, 22-Sep-26 12:15:14 PDT. The current time is Saturday, 28-Nov-26 01:18:48 PST."
+      "error": "Error validating access token: Session has expired on Tuesday, 22-Sep-26 12:15:14 PDT. The current time is Sunday, 29-Nov-26 01:15:20 PST."
     }
   },
   "buffer": {
@@ -76,7 +76,7 @@
         "id": "3VOFv5d2Q6g",
         "title": "AI Is Splitting Careers Into Two Tracks — Which One Are You On?",
         "publishedAt": "2026-07-22T14:03:03Z",
-        "views": "401",
+        "views": "405",
         "likes": "3",
         "comments": "0"
       }
