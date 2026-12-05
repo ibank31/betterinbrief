@@ -1,8 +1,8 @@
 {
-  "takenAt": "2026-12-04T02:27:19.347Z",
+  "takenAt": "2026-12-05T09:40:31.696Z",
   "instagram": {
     "account": {
-      "error": "Error validating access token: Session has expired on Tuesday, 22-Sep-26 12:15:14 PDT. The current time is Thursday, 03-Dec-26 18:27:19 PST."
+      "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
     }
   },
   "buffer": {
@@ -11,30 +11,30 @@
         "service": "youtube",
         "name": "Better In Brief",
         "windowDays": 30,
-        "metricsUpdatedAt": null,
+        "metricsUpdatedAt": "2026-12-05T02:24:29.814Z",
         "metrics": {
-          "postCount": 0,
+          "postCount": 2,
           "reactions": 0,
           "comments": 0,
           "engagementRate": "0%",
-          "views": 0
+          "views": 10
         }
       },
       {
         "service": "tiktok",
         "name": "betterinbrief",
         "windowDays": 30,
-        "metricsUpdatedAt": null,
+        "metricsUpdatedAt": "2026-12-05T00:28:06.413Z",
         "metrics": {
-          "postCount": 0,
-          "reactions": 0,
+          "postCount": 2,
+          "reactions": 3,
           "comments": 0,
-          "engagementRate": "0%",
-          "views": 0,
+          "engagementRate": "1.6%",
+          "views": 187,
           "shares": 0,
           "reach": 0,
-          "totalTimeWatched": 0,
-          "averageTimeWatched": 0
+          "totalTimeWatched": 12.08,
+          "averageTimeWatched": 3.53
         }
       }
     ]
@@ -44,10 +44,26 @@
       "id": "UCmcl3M92Py7CGQozYZSnXHQ",
       "title": "Better In Brief",
       "subscribers": "0",
-      "totalViews": "710",
-      "videoCount": "4"
+      "totalViews": "715",
+      "videoCount": "6"
     },
     "videos": [
+      {
+        "id": "i0Ko7RA87yg",
+        "title": "Meta and YouTube Lost in LA",
+        "publishedAt": "2026-12-04T08:09:34Z",
+        "views": "3",
+        "likes": "0",
+        "comments": "0"
+      },
+      {
+        "id": "dfWwbymvXB0",
+        "title": "Facebook's Own Research Read Back In Court",
+        "publishedAt": "2026-12-04T07:39:08Z",
+        "views": "7",
+        "likes": "0",
+        "comments": "0"
+      },
       {
         "id": "44JPv1t6UuQ",
         "title": "Job Switchers Out-Earn Loyal Employees Again - Fed Data Explains",
