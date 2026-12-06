@@ -1,5 +1,5 @@
 {
-  "takenAt": "2026-12-05T09:40:31.696Z",
+  "takenAt": "2026-12-06T09:21:38.592Z",
   "instagram": {
     "account": {
       "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
@@ -11,30 +11,30 @@
         "service": "youtube",
         "name": "Better In Brief",
         "windowDays": 30,
-        "metricsUpdatedAt": "2026-12-05T02:24:29.814Z",
+        "metricsUpdatedAt": "2026-12-06T01:52:13.001Z",
         "metrics": {
           "postCount": 2,
           "reactions": 0,
           "comments": 0,
           "engagementRate": "0%",
-          "views": 10
+          "views": 8
         }
       },
       {
         "service": "tiktok",
         "name": "betterinbrief",
         "windowDays": 30,
-        "metricsUpdatedAt": "2026-12-05T00:28:06.413Z",
+        "metricsUpdatedAt": "2026-12-05T23:09:20.087Z",
         "metrics": {
           "postCount": 2,
-          "reactions": 3,
+          "reactions": 4,
           "comments": 0,
-          "engagementRate": "1.6%",
-          "views": 187,
+          "engagementRate": "1.67%",
+          "views": 239,
           "shares": 0,
           "reach": 0,
-          "totalTimeWatched": 12.08,
-          "averageTimeWatched": 3.53
+          "totalTimeWatched": 15.15,
+          "averageTimeWatched": 3.29
         }
       }
     ]
@@ -44,7 +44,7 @@
       "id": "UCmcl3M92Py7CGQozYZSnXHQ",
       "title": "Better In Brief",
       "subscribers": "0",
-      "totalViews": "715",
+      "totalViews": "718",
       "videoCount": "6"
     },
     "videos": [
@@ -52,7 +52,7 @@
         "id": "i0Ko7RA87yg",
         "title": "Meta and YouTube Lost in LA",
         "publishedAt": "2026-12-04T08:09:34Z",
-        "views": "3",
+        "views": "1",
         "likes": "0",
         "comments": "0"
       },
