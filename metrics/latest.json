@@ -1,5 +1,5 @@
 {
-  "takenAt": "2026-12-06T09:21:38.592Z",
+  "takenAt": "2026-12-07T10:25:36.476Z",
   "instagram": {
     "account": {
       "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
@@ -11,30 +11,30 @@
         "service": "youtube",
         "name": "Better In Brief",
         "windowDays": 30,
-        "metricsUpdatedAt": "2026-12-06T01:52:13.001Z",
+        "metricsUpdatedAt": "2026-12-07T03:22:05.640Z",
         "metrics": {
           "postCount": 2,
           "reactions": 0,
           "comments": 0,
           "engagementRate": "0%",
-          "views": 8
+          "views": 5
         }
       },
       {
         "service": "tiktok",
         "name": "betterinbrief",
         "windowDays": 30,
-        "metricsUpdatedAt": "2026-12-05T23:09:20.087Z",
+        "metricsUpdatedAt": "2026-12-06T22:10:18.017Z",
         "metrics": {
           "postCount": 2,
           "reactions": 4,
           "comments": 0,
           "engagementRate": "1.67%",
-          "views": 239,
+          "views": 240,
           "shares": 0,
-          "reach": 0,
-          "totalTimeWatched": 15.15,
-          "averageTimeWatched": 3.29
+          "reach": 182,
+          "totalTimeWatched": 15.17,
+          "averageTimeWatched": 3.28
         }
       }
     ]
@@ -44,7 +44,7 @@
       "id": "UCmcl3M92Py7CGQozYZSnXHQ",
       "title": "Better In Brief",
       "subscribers": "0",
-      "totalViews": "718",
+      "totalViews": "715",
       "videoCount": "6"
     },
     "videos": [
@@ -52,7 +52,7 @@
         "id": "i0Ko7RA87yg",
         "title": "Meta and YouTube Lost in LA",
         "publishedAt": "2026-12-04T08:09:34Z",
-        "views": "1",
+        "views": "0",
         "likes": "0",
         "comments": "0"
       },
@@ -60,7 +60,7 @@
         "id": "dfWwbymvXB0",
         "title": "Facebook's Own Research Read Back In Court",
         "publishedAt": "2026-12-04T07:39:08Z",
-        "views": "7",
+        "views": "5",
         "likes": "0",
         "comments": "0"
       },
