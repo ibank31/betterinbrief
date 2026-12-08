@@ -1,5 +1,5 @@
 {
-  "takenAt": "2026-12-07T10:25:36.476Z",
+  "takenAt": "2026-12-08T12:15:56.788Z",
   "instagram": {
     "account": {
       "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
@@ -11,9 +11,9 @@
         "service": "youtube",
         "name": "Better In Brief",
         "windowDays": 30,
-        "metricsUpdatedAt": "2026-12-07T03:22:05.640Z",
+        "metricsUpdatedAt": "2026-12-08T07:10:26.868Z",
         "metrics": {
-          "postCount": 2,
+          "postCount": 3,
           "reactions": 0,
           "comments": 0,
           "engagementRate": "0%",
@@ -24,17 +24,17 @@
         "service": "tiktok",
         "name": "betterinbrief",
         "windowDays": 30,
-        "metricsUpdatedAt": "2026-12-06T22:10:18.017Z",
+        "metricsUpdatedAt": "2026-12-07T21:11:22.201Z",
         "metrics": {
           "postCount": 2,
           "reactions": 4,
           "comments": 0,
-          "engagementRate": "1.67%",
-          "views": 240,
+          "engagementRate": "1.65%",
+          "views": 242,
           "shares": 0,
-          "reach": 182,
-          "totalTimeWatched": 15.17,
-          "averageTimeWatched": 3.28
+          "reach": 239,
+          "totalTimeWatched": 15.25,
+          "averageTimeWatched": 3.24
         }
       }
     ]
@@ -45,9 +45,17 @@
       "title": "Better In Brief",
       "subscribers": "0",
       "totalViews": "715",
-      "videoCount": "6"
+      "videoCount": "7"
     },
     "videos": [
+      {
+        "id": "iE99912DfWg",
+        "title": "$100 Today Buys What $55 Did in 2000",
+        "publishedAt": "2026-12-08T01:00:13Z",
+        "views": "0",
+        "likes": "0",
+        "comments": "0"
+      },
       {
         "id": "i0Ko7RA87yg",
         "title": "Meta and YouTube Lost in LA",
