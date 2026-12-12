@@ -1,5 +1,5 @@
 {
-  "takenAt": "2026-12-11T17:00:23.114Z",
+  "takenAt": "2026-12-12T15:58:45.112Z",
   "instagram": {
     "account": {
       "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
@@ -11,7 +11,7 @@
         "service": "youtube",
         "name": "Better In Brief",
         "windowDays": 30,
-        "metricsUpdatedAt": "2026-12-11T11:00:16.298Z",
+        "metricsUpdatedAt": "2026-12-12T13:13:02.421Z",
         "metrics": {
           "postCount": 3,
           "reactions": 0,
@@ -24,7 +24,7 @@
         "service": "tiktok",
         "name": "betterinbrief",
         "windowDays": 30,
-        "metricsUpdatedAt": "2026-12-10T18:14:16.433Z",
+        "metricsUpdatedAt": "2026-12-12T11:54:08.282Z",
         "metrics": {
           "postCount": 3,
           "reactions": 5,
@@ -32,7 +32,7 @@
           "engagementRate": "1.56%",
           "views": 320,
           "shares": 0,
-          "reach": 304,
+          "reach": 320,
           "totalTimeWatched": 20.48,
           "averageTimeWatched": 3.09
         }
@@ -44,8 +44,8 @@
       "id": "UCmcl3M92Py7CGQozYZSnXHQ",
       "title": "Better In Brief",
       "subscribers": "0",
-      "totalViews": "715",
-      "videoCount": "7"
+      "totalViews": "710",
+      "videoCount": "5"
     },
     "videos": [
       {
@@ -53,22 +53,6 @@
         "title": "$100 Today Buys What $55 Did in 2000",
         "publishedAt": "2026-12-08T01:00:13Z",
         "views": "0",
-        "likes": "0",
-        "comments": "0"
-      },
-      {
-        "id": "i0Ko7RA87yg",
-        "title": "Meta and YouTube Lost in LA",
-        "publishedAt": "2026-12-04T08:09:34Z",
-        "views": "0",
-        "likes": "0",
-        "comments": "0"
-      },
-      {
-        "id": "dfWwbymvXB0",
-        "title": "Facebook's Own Research Read Back In Court",
-        "publishedAt": "2026-12-04T07:39:08Z",
-        "views": "5",
         "likes": "0",
         "comments": "0"
       },
