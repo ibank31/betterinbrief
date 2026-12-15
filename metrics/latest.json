@@ -1,5 +1,5 @@
 {
-  "takenAt": "2026-12-14T16:14:50.633Z",
+  "takenAt": "2026-12-15T20:48:37.073Z",
   "instagram": {
     "account": {
       "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
@@ -11,9 +11,9 @@
         "service": "youtube",
         "name": "Better In Brief",
         "windowDays": 30,
-        "metricsUpdatedAt": "2026-12-14T01:01:15.678Z",
+        "metricsUpdatedAt": "2026-12-15T20:34:13.269Z",
         "metrics": {
-          "postCount": 5,
+          "postCount": 6,
           "reactions": 0,
           "comments": 0,
           "engagementRate": "0%",
@@ -24,7 +24,7 @@
         "service": "tiktok",
         "name": "betterinbrief",
         "windowDays": 30,
-        "metricsUpdatedAt": "2026-12-14T14:19:24.391Z",
+        "metricsUpdatedAt": "2026-12-15T13:19:14.837Z",
         "metrics": {
           "postCount": 3,
           "reactions": 5,
@@ -45,9 +45,17 @@
       "title": "Better In Brief",
       "subscribers": "0",
       "totalViews": "710",
-      "videoCount": "7"
+      "videoCount": "8"
     },
     "videos": [
+      {
+        "id": "abPnl_84_G8",
+        "title": "America Lost Money on Every Penny It Made",
+        "publishedAt": "2026-12-15T01:00:08Z",
+        "views": "0",
+        "likes": "0",
+        "comments": "0"
+      },
       {
         "id": "cjBnUONKIBo",
         "title": "You Can Destroy 30% of a QR Code and It Still Works",
