@@ -1,5 +1,5 @@
 {
-  "takenAt": "2026-12-15T20:48:37.073Z",
+  "takenAt": "2026-12-16T12:48:19.314Z",
   "instagram": {
     "account": {
       "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
@@ -11,9 +11,9 @@
         "service": "youtube",
         "name": "Better In Brief",
         "windowDays": 30,
-        "metricsUpdatedAt": "2026-12-15T20:34:13.269Z",
+        "metricsUpdatedAt": "2026-12-16T01:01:42.506Z",
         "metrics": {
-          "postCount": 6,
+          "postCount": 7,
           "reactions": 0,
           "comments": 0,
           "engagementRate": "0%",
@@ -24,17 +24,17 @@
         "service": "tiktok",
         "name": "betterinbrief",
         "windowDays": 30,
-        "metricsUpdatedAt": "2026-12-15T13:19:14.837Z",
+        "metricsUpdatedAt": "2026-12-16T12:20:39.000Z",
         "metrics": {
-          "postCount": 3,
-          "reactions": 5,
+          "postCount": 7,
+          "reactions": 18,
           "comments": 0,
-          "engagementRate": "1.56%",
-          "views": 320,
+          "engagementRate": "2.59%",
+          "views": 695,
           "shares": 0,
-          "reach": 320,
-          "totalTimeWatched": 17.48,
-          "averageTimeWatched": 2.69
+          "reach": 464,
+          "totalTimeWatched": 51.95,
+          "averageTimeWatched": 3.67
         }
       }
     ]
@@ -45,9 +45,17 @@
       "title": "Better In Brief",
       "subscribers": "0",
       "totalViews": "710",
-      "videoCount": "8"
+      "videoCount": "9"
     },
     "videos": [
+      {
+        "id": "CPXDwbX8ERc",
+        "title": "McDonald's Real Business Is Rent",
+        "publishedAt": "2026-12-16T01:00:15Z",
+        "views": "0",
+        "likes": "0",
+        "comments": "0"
+      },
       {
         "id": "abPnl_84_G8",
         "title": "America Lost Money on Every Penny It Made",
