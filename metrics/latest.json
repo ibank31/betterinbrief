@@ -1,5 +1,5 @@
 {
-  "takenAt": "2026-12-16T12:48:19.314Z",
+  "takenAt": "2026-12-17T07:41:04.480Z",
   "instagram": {
     "account": {
       "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
@@ -11,9 +11,9 @@
         "service": "youtube",
         "name": "Better In Brief",
         "windowDays": 30,
-        "metricsUpdatedAt": "2026-12-16T01:01:42.506Z",
+        "metricsUpdatedAt": "2026-12-17T01:02:45.447Z",
         "metrics": {
-          "postCount": 7,
+          "postCount": 8,
           "reactions": 0,
           "comments": 0,
           "engagementRate": "0%",
@@ -24,17 +24,17 @@
         "service": "tiktok",
         "name": "betterinbrief",
         "windowDays": 30,
-        "metricsUpdatedAt": "2026-12-16T12:20:39.000Z",
+        "metricsUpdatedAt": "2026-12-17T01:36:25.027Z",
         "metrics": {
-          "postCount": 7,
+          "postCount": 8,
           "reactions": 18,
-          "comments": 0,
-          "engagementRate": "2.59%",
-          "views": 695,
+          "comments": 1,
+          "engagementRate": "2.7%",
+          "views": 704,
           "shares": 0,
           "reach": 464,
-          "totalTimeWatched": 51.95,
-          "averageTimeWatched": 3.67
+          "totalTimeWatched": 52.08,
+          "averageTimeWatched": 3.43
         }
       }
     ]
@@ -45,9 +45,17 @@
       "title": "Better In Brief",
       "subscribers": "0",
       "totalViews": "710",
-      "videoCount": "9"
+      "videoCount": "10"
     },
     "videos": [
+      {
+        "id": "p5Ut-MmVTpg",
+        "title": "Amazon's Profit Is Not in the Boxes",
+        "publishedAt": "2026-12-17T01:00:35Z",
+        "views": "5",
+        "likes": "0",
+        "comments": "1"
+      },
       {
         "id": "CPXDwbX8ERc",
         "title": "McDonald's Real Business Is Rent",

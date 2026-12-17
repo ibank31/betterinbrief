@@ -1,0 +1,133 @@
+{
+  "takenAt": "2026-12-17T07:41:04.480Z",
+  "instagram": {
+    "account": {
+      "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
+    }
+  },
+  "buffer": {
+    "channels": [
+      {
+        "service": "youtube",
+        "name": "Better In Brief",
+        "windowDays": 30,
+        "metricsUpdatedAt": "2026-12-17T01:02:45.447Z",
+        "metrics": {
+          "postCount": 8,
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": "0%",
+          "views": 5
+        }
+      },
+      {
+        "service": "tiktok",
+        "name": "betterinbrief",
+        "windowDays": 30,
+        "metricsUpdatedAt": "2026-12-17T01:36:25.027Z",
+        "metrics": {
+          "postCount": 8,
+          "reactions": 18,
+          "comments": 1,
+          "engagementRate": "2.7%",
+          "views": 704,
+          "shares": 0,
+          "reach": 464,
+          "totalTimeWatched": 52.08,
+          "averageTimeWatched": 3.43
+        }
+      }
+    ]
+  },
+  "youtube": {
+    "channel": {
+      "id": "UCmcl3M92Py7CGQozYZSnXHQ",
+      "title": "Better In Brief",
+      "subscribers": "0",
+      "totalViews": "710",
+      "videoCount": "10"
+    },
+    "videos": [
+      {
+        "id": "p5Ut-MmVTpg",
+        "title": "Amazon's Profit Is Not in the Boxes",
+        "publishedAt": "2026-12-17T01:00:35Z",
+        "views": "5",
+        "likes": "0",
+        "comments": "1"
+      },
+      {
+        "id": "CPXDwbX8ERc",
+        "title": "McDonald's Real Business Is Rent",
+        "publishedAt": "2026-12-16T01:00:15Z",
+        "views": "0",
+        "likes": "0",
+        "comments": "0"
+      },
+      {
+        "id": "abPnl_84_G8",
+        "title": "America Lost Money on Every Penny It Made",
+        "publishedAt": "2026-12-15T01:00:08Z",
+        "views": "0",
+        "likes": "0",
+        "comments": "0"
+      },
+      {
+        "id": "cjBnUONKIBo",
+        "title": "You Can Destroy 30% of a QR Code and It Still Works",
+        "publishedAt": "2026-12-14T01:00:03Z",
+        "views": "0",
+        "likes": "0",
+        "comments": "0"
+      },
+      {
+        "id": "swEuUUL7mp4",
+        "title": "Every Price at Costco Looks Like a Mistake",
+        "publishedAt": "2026-12-13T01:00:26Z",
+        "views": "0",
+        "likes": "0",
+        "comments": "0"
+      },
+      {
+        "id": "iE99912DfWg",
+        "title": "$100 Today Buys What $55 Did in 2000",
+        "publishedAt": "2026-12-08T01:00:13Z",
+        "views": "0",
+        "likes": "0",
+        "comments": "0"
+      },
+      {
+        "id": "44JPv1t6UuQ",
+        "title": "Job Switchers Out-Earn Loyal Employees Again - Fed Data Explains",
+        "publishedAt": "2026-07-25T23:11:59Z",
+        "views": "13",
+        "likes": "0",
+        "comments": "0"
+      },
+      {
+        "id": "oNCyQxw_UHQ",
+        "title": "Same Job Title. 62% More Pay. Here's the Skill Gap.",
+        "publishedAt": "2026-07-25T08:09:17Z",
+        "views": "284",
+        "likes": "1",
+        "comments": "0"
+      },
+      {
+        "id": "1fU-2SwN17s",
+        "title": "AI Could Affect 1 in 4 Workers — But Not How You Think",
+        "publishedAt": "2026-07-22T22:38:58Z",
+        "views": "8",
+        "likes": "0",
+        "comments": "0"
+      },
+      {
+        "id": "3VOFv5d2Q6g",
+        "title": "AI Is Splitting Careers Into Two Tracks — Which One Are You On?",
+        "publishedAt": "2026-07-22T14:03:03Z",
+        "views": "405",
+        "likes": "3",
+        "comments": "0"
+      }
+    ]
+  }
+}
