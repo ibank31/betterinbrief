@@ -1,5 +1,5 @@
 {
-  "takenAt": "2026-12-19T06:50:27.901Z",
+  "takenAt": "2026-12-20T06:57:20.567Z",
   "instagram": {
     "account": {
       "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
@@ -24,7 +24,7 @@
         "service": "tiktok",
         "name": "betterinbrief",
         "windowDays": 30,
-        "metricsUpdatedAt": "2026-12-18T10:22:15.184Z",
+        "metricsUpdatedAt": "2026-12-19T09:23:09.400Z",
         "metrics": {
           "postCount": 8,
           "reactions": 24,
@@ -32,7 +32,7 @@
           "engagementRate": "3.02%",
           "views": 829,
           "shares": 0,
-          "reach": 705,
+          "reach": 805,
           "totalTimeWatched": 60.33,
           "averageTimeWatched": 3.43
         }
