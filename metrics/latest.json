@@ -1,5 +1,5 @@
 {
-  "takenAt": "2026-12-26T07:42:26.934Z",
+  "takenAt": "2026-12-27T07:40:32.594Z",
   "instagram": {
     "account": {
       "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
@@ -11,9 +11,9 @@
         "service": "youtube",
         "name": "Better In Brief",
         "windowDays": 30,
-        "metricsUpdatedAt": "2026-12-26T04:36:03.327Z",
+        "metricsUpdatedAt": "2026-12-26T12:57:37.646Z",
         "metrics": {
-          "postCount": 8,
+          "postCount": 9,
           "reactions": 0,
           "comments": 1,
           "engagementRate": "0%",
@@ -24,17 +24,17 @@
         "service": "tiktok",
         "name": "betterinbrief",
         "windowDays": 30,
-        "metricsUpdatedAt": "2026-12-26T02:30:17.757Z",
+        "metricsUpdatedAt": "2026-12-27T01:31:13.804Z",
         "metrics": {
-          "postCount": 8,
-          "reactions": 24,
-          "comments": 1,
-          "engagementRate": "3.01%",
-          "views": 830,
+          "postCount": 9,
+          "reactions": 26,
+          "comments": 2,
+          "engagementRate": "2.96%",
+          "views": 946,
           "shares": 0,
           "reach": 830,
-          "totalTimeWatched": 50.3,
-          "averageTimeWatched": 2.7
+          "totalTimeWatched": 63.33,
+          "averageTimeWatched": 3.02
         }
       }
     ]
@@ -44,10 +44,18 @@
       "id": "UCmcl3M92Py7CGQozYZSnXHQ",
       "title": "Better In Brief",
       "subscribers": "0",
-      "totalViews": "710",
-      "videoCount": "10"
+      "totalViews": "718",
+      "videoCount": "11"
     },
     "videos": [
+      {
+        "id": "LGwzQpeq6uc",
+        "title": "22% bracket. Not all your money.",
+        "publishedAt": "2026-12-26T12:56:33Z",
+        "views": "8",
+        "likes": "0",
+        "comments": "1"
+      },
       {
         "id": "p5Ut-MmVTpg",
         "title": "Amazon's Profit Is Not in the Boxes",
